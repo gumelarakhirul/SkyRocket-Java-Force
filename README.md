@@ -1,3 +1,16 @@
+# Sky Rocket Java Force
+
+A Java space shooter that uses lists, stacks and hash tables to explore data structures in a game.
+
+## Start here
+
+[Open `game`](game)
+
+Follow how the game uses lists, stacks and hash tables. Check the leaderboard file separately from the game source.
+
+<details>
+<summary>Original project documentation</summary>
+
 # 🚀 SKY ROCKET: JAVA FORCE
 
 ![Java](https://img.shields.io/badge/Java-17-orange)
@@ -146,3 +159,5 @@ Main.java
 # 📄 License
 
 This project was developed for educational purposes.
+
+</details>
