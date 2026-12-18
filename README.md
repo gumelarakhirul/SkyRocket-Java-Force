@@ -8,6 +8,16 @@ A Java space shooter that uses lists, stacks and hash tables to explore data str
 
 Follow how the game uses lists, stacks and hash tables. Check the leaderboard file separately from the game source.
 
+## Opening the game in an IDE
+
+1. Use JDK 17 or newer and set the outer [game](game) directory as the source root. The entry point is [game.main.Main](game/game/main/Main.java). Setting the inner `game/game` folder as the source root breaks the package layout.
+2. Add compatible VLCJ and JNA dependencies to the classpath. Check [Library](game/game/Library) for the versions used by this project. Install VLC with an architecture matching the JVM for native playback.
+3. Include the outer `game` directory on the runtime classpath so the class loader can find media. Launch `game.main.Main` from the project root.
+
+### If playback fails
+
+Check that the runtime resource paths retain their exact case. The intro uses `game/image/History.mp4`, defeat uses `game/image/End_Game.mp4` and victory uses `game/image/menang.mp4`. Sound effects belong under `game/obj/sound/`. Rebuild from source instead of relying on previously compiled files in `out/`.
+
 <details>
 <summary>Original project documentation</summary>
 
